@@ -6,7 +6,7 @@ import Image from "next/image";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 
-const REDIRECT_URL = "https://redirect.topfinanzas.com/experimento_test_1";
+const REDIRECT_URL = "https://redirect.topfinanzas.com/experimento_test_3";
 
 const STEP_1_OPTIONS = [
   "Building credit / New to credit",
@@ -21,7 +21,7 @@ const STEP_2_OPTIONS = [
   "Fast / instant decision",
 ];
 
-export default function FinanceQuizRecommenderP1Page() {
+export default function FinanceQuizRecommenderP4Page() {
   const [step, setStep] = useState(1);
 
   const handleStep1Select = () => {
