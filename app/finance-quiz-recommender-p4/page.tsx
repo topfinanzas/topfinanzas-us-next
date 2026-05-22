@@ -111,7 +111,7 @@ export default function FinanceQuizRecommenderP1Page() {
             {step === 1 && (
               <motion.div
                 key="step-1"
-                id="paso-1-quiz-finance-01"
+                id="paso-1-quiz-finance-04"
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.95 }}
@@ -148,7 +148,7 @@ export default function FinanceQuizRecommenderP1Page() {
             {step === 2 && (
               <motion.div
                 key="step-2"
-                id="paso-2-quiz-finance-01"
+                id="paso-2-quiz-finance-04"
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.95 }}
