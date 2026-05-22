@@ -121,7 +121,7 @@ pnpm build && git add . && git commit -m "fix: Add content buffer between ads an
 
 ---
 
-**Repository**: juanjaragavi/topfinanzas-us-next  
+**Repository**: <https://gitlab.com/topnetworks-inc/topfinanzas-us-next.git>  
 **Branch**: dev  
 **Framework**: Next.js 15+ (App Router)  
 **Ad System**: ActView Ads (proprietary)

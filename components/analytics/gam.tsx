@@ -10,7 +10,7 @@ type GoogletagSize = [number, number] | Array<[number, number]>;
 
 interface GoogletagPubAdsService {
   enableSingleRequest: () => void;
-  setTargeting: (key: string, value: string | string[]) => void;
+  setTargeting?: (key: string, value: string | string[]) => void;
   refresh: (slots?: GoogletagSlot[]) => void;
 }
 
@@ -88,7 +88,9 @@ export default function GoogleAdManager() {
             } else {
               const pubads = googletag.pubads();
               Object.entries(targeting).forEach(([key, value]) => {
-                pubads.setTargeting(key, value);
+                if (typeof pubads.setTargeting === "function") {
+                  pubads.setTargeting(key, value);
+                }
               });
             }
 
@@ -153,7 +155,7 @@ export default function GoogleAdManager() {
                       '/${GAM_NETWORK_CODE}/us_topfinanzas_header',
                       [[728, 90], [970, 90], [320, 50]],
                       'gam-header-ad'
-                    ).addService(window.googletag.pubads());
+                    ).addService(googletag.pubads());
                   }
                   
                   // Sidebar ad slot
@@ -162,7 +164,7 @@ export default function GoogleAdManager() {
                       '/${GAM_NETWORK_CODE}/us_topfinanzas_sidebar',
                       [[300, 250], [336, 280], [300, 600]],
                       'gam-sidebar-ad'
-                    ).addService(window.googletag.pubads());
+                    ).addService(googletag.pubads());
                   }
                   
                   // Content ad slot
@@ -171,7 +173,7 @@ export default function GoogleAdManager() {
                       '/${GAM_NETWORK_CODE}/us_topfinanzas_content',
                       [[728, 90], [300, 250], [336, 280]],
                       'gam-content-ad'
-                    ).addService(window.googletag.pubads());
+                    ).addService(googletag.pubads());
                   }
                   
                   // Footer ad slot
@@ -180,7 +182,7 @@ export default function GoogleAdManager() {
                       '/${GAM_NETWORK_CODE}/us_topfinanzas_footer',
                       [[728, 90], [970, 90], [320, 50]],
                       'gam-footer-ad'
-                    ).addService(window.googletag.pubads());
+                    ).addService(googletag.pubads());
                   }
                   
                   analyticsLogger.debug('GAM: Ad slots defined for network ${GAM_NETWORK_CODE}');

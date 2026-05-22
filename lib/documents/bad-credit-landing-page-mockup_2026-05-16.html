@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bad Credit Landing — Mockup | Top Finance US</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1a2b3c;
+      --blue: #3b82f6;
+      --blue-dark: #0056b3;
+      --blue-footer: #3e73c4;
+      --green: #22c55e;
+      --green-dark: #16a34a;
+      --text: #222222;
+      --muted: #6b7280;
+      --bg: #ffffff;
+      --bg-soft: #f9fafb;
+      --border: #e5e7eb;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      background: #eef0f3;
+    }
+
+    body {
+      font-family: 'Poppins', system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 64px;
+    }
+
+    /* MOCKUP NOTE BAR */
+    .mock-note {
+      background: var(--navy);
+      color: #fff;
+      font-size: 12px;
+      text-align: center;
+      padding: 8px 16px;
+      letter-spacing: .02em;
+    }
+
+    .mock-note b {
+      color: var(--green);
+    }
+
+    /* PAGE FRAME — simulates the centered mobile-first column of the real portal */
+    .page {
+      max-width: 600px;
+      margin: 0 auto;
+      background: var(--bg);
+      min-height: 100vh;
+      box-shadow: 0 0 40px rgba(0, 0, 0, .08);
+    }
+
+    /* 1. HEADER MINIMAL */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo-mark {
+      width: 34px;
+      height: 34px;
+      display: flex;
+      align-items: flex-end;
+      gap: 3px;
+    }
+
+    .logo-mark span {
+      display: block;
+      width: 7px;
+      border-radius: 2px;
+      transform: skewX(-18deg);
+    }
+
+    .logo-mark span:nth-child(1) {
+      height: 14px;
+      background: var(--green);
+    }
+
+    .logo-mark span:nth-child(2) {
+      height: 22px;
+      background: #5b9bd5;
+    }
+
+    .logo-mark span:nth-child(3) {
+      height: 30px;
+      background: var(--blue-dark);
+    }
+
+    .logo-text {
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--navy);
+      letter-spacing: -.02em;
+    }
+
+    .logo-text em {
+      color: var(--blue);
+      font-style: normal;
+    }
+
+    .logo-tag {
+      display: block;
+      font-size: 7px;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    /* 2. HERO */
+    .hero {
+      padding: 28px 22px 18px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 25px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.25;
+      letter-spacing: -.01em;
+    }
+
+    .hero h1 .hl {
+      color: var(--green-dark);
+    }
+
+    .hero p {
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .profile-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 14px;
+      background: #ecfdf5;
+      border: 1px solid #bbf7d0;
+      color: var(--green-dark);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .profile-chip::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+    }
+
+    /* 3. TRUST STRIP */
+    .trust {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 14px;
+      padding: 12px 18px;
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .trust span {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .trust span::before {
+      content: "\2713";
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    /* 4. PROGRESS NUDGE */
+    .progress-wrap {
+      padding: 16px 22px 4px;
+    }
+
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .progress-label .count {
+      color: var(--green-dark);
+    }
+
+    .progress-bar {
+      height: 7px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0;
+      background: var(--green);
+      border-radius: 999px;
+      transition: width .5s ease;
+    }
+
+    /* AD SLOTS */
+    .ad {
+      margin: 18px 22px;
+      border: 1px dashed #c4c9d0;
+      border-radius: 10px;
+      background: repeating-linear-gradient(45deg, #fafbfc, #fafbfc 10px, #f1f3f5 10px, #f1f3f5 20px);
+      text-align: center;
+      color: #9aa1ab;
+    }
+
+    .ad .ad-label {
+      font-size: 9px;
+      letter-spacing: .14em;
+      padding-top: 6px;
+    }
+
+    .ad .ad-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .ad-300 {
+      height: 250px;
+    }
+
+    .ad-300 .ad-box {
+      height: 232px;
+    }
+
+    /* SECTION TITLES */
+    .sec-title {
+      padding: 14px 22px 2px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    /* 6. CARDS */
+    .cards {
+      padding: 6px 22px 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .ccard {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      position: relative;
+      transition: .2s;
+      background: #fff;
+    }
+
+    .ccard.viewed {
+      border-color: #bbf7d0;
+      background: #f6fef9;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      padding: 4px 9px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+
+    .badge.green {
+      background: #ecfdf5;
+      color: var(--green-dark);
+    }
+
+    .badge.blue {
+      background: #eff6ff;
+      color: var(--blue-dark);
+    }
+
+    .badge.amber {
+      background: #fffbeb;
+      color: #b45309;
+    }
+
+    .ccard h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .ccard ul {
+      list-style: none;
+      margin-bottom: 14px;
+    }
+
+    .ccard li {
+      font-size: 13px;
+      color: var(--text);
+      padding-left: 20px;
+      position: relative;
+      margin-bottom: 5px;
+    }
+
+    .ccard li::before {
+      content: "\2713";
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      cursor: pointer;
+      border: none;
+      background: var(--blue);
+      color: #fff;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 13px 20px;
+      border-radius: var(--radius);
+      transition: .15s;
+    }
+
+    .btn:hover {
+      background: #2f6fe0;
+    }
+
+    .btn:active {
+      transform: scale(.98);
+    }
+
+    .viewed-flag {
+      display: none;
+      margin-top: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--green-dark);
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ccard.viewed .viewed-flag {
+      display: flex;
+    }
+
+    .ccard.viewed .btn {
+      background: #fff;
+      color: var(--blue-dark);
+      border: 1.5px solid var(--blue);
+    }
+
+    /* 7. EXPLORE INVITE */
+    .invite {
+      margin: 16px 22px;
+      padding: 14px 16px;
+      background: #eff6ff;
+      border-radius: 12px;
+      font-size: 13px;
+      color: var(--blue-dark);
+      text-align: center;
+      font-weight: 500;
+    }
+
+    /* MORE OPTIONS */
+    .more-btn {
+      margin: 6px 22px 0;
+      display: block;
+      width: calc(100% - 44px);
+      cursor: pointer;
+      background: #fff;
+      color: var(--blue-dark);
+      border: 1.5px solid var(--blue);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 13px;
+      border-radius: var(--radius);
+    }
+
+    /* 9. FAQ */
+    .faq {
+      padding: 8px 22px;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+      padding: 15px 28px 15px 0;
+      position: relative;
+    }
+
+    .faq-q::after {
+      content: "\203A";
+      position: absolute;
+      right: 4px;
+      top: 50%;
+      transform: translateY(-50%) rotate(90deg);
+      transition: .2s;
+      color: var(--blue);
+      font-size: 20px;
+    }
+
+    .faq-item.open .faq-q::after {
+      transform: translateY(-50%) rotate(-90deg);
+    }
+
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .25s ease;
+    }
+
+    .faq-a p {
+      font-size: 13px;
+      color: var(--muted);
+      padding: 0 0 15px;
+    }
+
+    /* 10. LIMITED OFFER CALLOUT */
+    .offer {
+      margin: 20px 22px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 18px;
+      text-align: center;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, .05);
+    }
+
+    .offer .bell {
+      font-size: 11px;
+      font-weight: 700;
+      color: #dc2626;
+      letter-spacing: .04em;
+    }
+
+    .offer h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 6px 0 4px;
+    }
+
+    .offer p {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .offer .btn {
+      max-width: 240px;
+      margin: 0 auto;
+    }
+
+    /* CALLOUT (Stay Tuned style, brand left-border) */
+    .callout {
+      margin: 18px 22px;
+      background: var(--bg-soft);
+      border-left: 4px solid var(--blue-dark);
+      padding: 14px 16px;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .callout h4 {
+      font-size: 14px;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .callout p {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--blue-footer);
+      color: #fff;
+      padding: 26px 22px;
+      margin-top: 14px;
+    }
+
+    footer .f-logo {
+      font-weight: 700;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    footer .f-disc {
+      font-size: 9px;
+      line-height: 1.6;
+      opacity: .85;
+      text-transform: uppercase;
+    }
+
+    footer .f-legal {
+      font-size: 9px;
+      opacity: .8;
+      margin-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, .2);
+      padding-top: 12px;
+    }
+
+    /* STICKY AD */
+    .sticky-ad {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 60px;
+      z-index: 50;
+      background: #f1f3f5;
+      border-top: 1px solid #c4c9d0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 600;
+      color: #9aa1ab;
+      letter-spacing: .1em;
+    }
+
+    .sticky-ad .x {
+      position: absolute;
+      right: 10px;
+      top: 6px;
+      font-size: 14px;
+      color: #9aa1ab;
+      cursor: pointer;
+    }
+
+    /* TOAST */
+    .toast {
+      position: fixed;
+      bottom: 80px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--navy);
+      color: #fff;
+      font-size: 12px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      opacity: 0;
+      transition: .3s;
+      z-index: 60;
+      pointer-events: none;
+      max-width: 90%;
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="mock-note">MOCKUP DE CONCEPTO — Landing Bad Credit (post-quiz) · <b>no es la página productiva</b> ·
+    paleta alineada a us.topfinanzas.com</div>
+
+  <div class="page">
+
+    <!-- 1. HEADER MINIMAL (sin nav, sin search → cero fuga) -->
+    <header>
+      <div class="logo">
+        <div class="logo-mark"><span></span><span></span><span></span></div>
+        <div>
+          <div class="logo-text">Top<em>Finance</em></div>
+          <span class="logo-tag">Financial Well Being for All</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. HERO — usa el OUTPUT del quiz, no re-pregunta -->
+    <section class="hero">
+      <h1>Good news — here are <span class="hl">5 cards</span> for your credit profile</h1>
+      <p>Cards selected for people rebuilding or building credit. Compare them all — it's free.</p>
+      <div class="profile-chip">Your profile: Poor credit · Wants approval</div>
+    </section>
+
+    <!-- 3. TRUST STRIP -->
+    <div class="trust">
+      <span>Soft check only</span>
+      <span>No impact on your credit score</span>
+      <span>Always free to compare</span>
+    </div>
+
+    <!-- 4. PROGRESS NUDGE -->
+    <div class="progress-wrap">
+      <div class="progress-label"><span>Your matches explored</span><span class="count" id="pcount">0 of 5</span></div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="pfill"></div>
+      </div>
+    </div>
+
+    <!-- 5. AD SLOT GAM #1 -->
+    <div class="ad ad-300">
+      <div class="ad-label">ADVERTISEMENT</div>
+      <div class="ad-box">GAM Ad Slot #1 · 300×250</div>
+    </div>
+
+    <!-- 6. CARDS -->
+    <div class="sec-title">Your 5 best matches</div>
+    <div class="cards" id="cards">
+
+      <div class="ccard" data-card="Secured Card">
+        <span class="badge green">Easiest approval</span>
+        <h3>Secured Card — Approval Without Credit History</h3>
+        <ul>
+          <li>Approval even with no credit history</li>
+          <li>Refundable security deposit</li>
+          <li>Reports to all 3 credit bureaus</li>
+        </ul>
+        <button class="btn">See how to apply &rarr;</button>
+        <div class="viewed-flag">&#10003; Viewed — explore the others</div>
+      </div>
+
+      <div class="ccard" data-card="Unsecured Card">
+        <span class="badge blue">No deposit</span>
+        <h3>Unsecured Card for Bad Credit</h3>
+        <ul>
+          <li>No security deposit required</li>
+          <li>Designed for scores under 580</li>
+          <li>Fast online decision</li>
+        </ul>
+        <button class="btn">See how to apply &rarr;</button>
+        <div class="viewed-flag">&#10003; Viewed — explore the others</div>
+      </div>
+
+      <div class="ccard" data-card="Credit Builder">
+        <span class="badge green">Rebuilds score fastest</span>
+        <h3>Credit Builder Card</h3>
+        <ul>
+          <li>Builds credit with every on-time payment</li>
+          <li>Soft check to pre-qualify</li>
+          <li>Reports to all 3 credit bureaus</li>
+        </ul>
+        <button class="btn">See how to apply &rarr;</button>
+        <div class="viewed-flag">&#10003; Viewed — explore the others</div>
+      </div>
+
+      <div class="ccard" data-card="Store Card">
+        <span class="badge amber">High approval odds</span>
+        <h3>Retail Card for Bad Credit</h3>
+        <ul>
+          <li>Easier approval than major cards</li>
+          <li>Great for everyday shopping</li>
+          <li>Build credit while you spend</li>
+        </ul>
+        <button class="btn">See how to apply &rarr;</button>
+        <div class="viewed-flag">&#10003; Viewed — explore the others</div>
+      </div>
+
+      <div class="ccard" data-card="Readers Pick">
+        <span class="badge blue">Most popular</span>
+        <h3>Reader's Pick — Most Requested</h3>
+        <ul>
+          <li>Most-requested card by our readers</li>
+          <li>No annual fee option available</li>
+          <li>Soft check to see if you pre-qualify</li>
+        </ul>
+        <button class="btn">See how to apply &rarr;</button>
+        <div class="viewed-flag">&#10003; Viewed — explore the others</div>
+      </div>
+
+    </div>
+
+    <!-- 7. EXPLORE INVITE -->
+    <div class="invite">
+      Not sure which one fits? Tap each card to see how to apply — comparing is free and won't affect your score.
+    </div>
+
+    <!-- 8. AD SLOT GAM #2 -->
+    <div class="ad ad-300">
+      <div class="ad-label">ADVERTISEMENT</div>
+      <div class="ad-box">GAM Ad Slot #2 · 300×250</div>
+    </div>
+
+    <!-- 9. MORE OPTIONS -->
+    <button class="more-btn" id="moreBtn">See 3 more cards for bad credit</button>
+
+    <!-- 9b. FAQ subprime -->
+    <div class="sec-title">Common questions</div>
+    <div class="faq" id="faq">
+      <div class="faq-item">
+        <button class="faq-q">Can I get a credit card with bad credit?</button>
+        <div class="faq-a">
+          <p>Yes. Secured cards, credit-builder cards and some unsecured cards are designed for scores under 580.
+            Approval is never guaranteed, but the cards above are the ones most likely to fit a lower-credit profile.
+          </p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What's the difference between a secured and unsecured card?</button>
+        <div class="faq-a">
+          <p>A secured card requires a refundable deposit that usually sets your limit — it's the easiest to be approved
+            for. An unsecured card has no deposit, but approval standards are slightly higher.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How fast can a credit card rebuild my score?</button>
+        <div class="faq-a">
+          <p>With on-time payments and low balances, many people see movement within 3 to 6 months. Cards that report to
+            all 3 bureaus tend to help fastest.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10. LIMITED OFFER CALLOUT -->
+    <div class="offer">
+      <div class="bell">&#128276; MOST REQUESTED</div>
+      <h3>Top Card for Bad Credit</h3>
+      <p>The card our bad-credit readers check most often. See if it fits you.</p>
+      <button class="btn">See how to apply &rarr;</button>
+    </div>
+
+    <!-- CALLOUT brand -->
+    <div class="callout">
+      <h4>Still building your score?</h4>
+      <p>Explore our free resources on raising your credit score without letting banks profit from your situation.</p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="f-logo">TopFinance</div>
+      <div class="f-disc">All rights reserved, &copy;Top Networks Inc 2026. Reproduction in whole or in part by any
+        means is prohibited without the express written authorization of its owner.</div>
+      <div class="f-legal">A Top Networks Inc. Product · Terms and Conditions · Privacy Policy · Cookie Policy</div>
+    </footer>
+
+  </div>
+
+  <!-- 11. STICKY AD -->
+  <div class="sticky-ad" id="stickyAd">
+    GAM STICKY ANCHOR · 320×50
+    <span class="x" onclick="document.getElementById('stickyAd').style.display='none'">&times;</span>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    var explored = new Set();
+    var fill = document.getElementById('pfill');
+    var count = document.getElementById('pcount');
+    var toast = document.getElementById('toast');
+    var toastTimer;
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2600);
+    }
+
+    // CARD CLICK = mark viewed + advance progress (simula apertura de artículo del portal)
+    document.querySelectorAll('.ccard .btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var card = btn.closest('.ccard');
+        var name = card.getAttribute('data-card');
+        if (!explored.has(name)) {
+          explored.add(name);
+          card.classList.add('viewed');
+          var n = explored.size;
+          count.textContent = n + ' of 5';
+          fill.style.width = (n / 5 * 100) + '%';
+          if (n === 5) {
+            showToast('All 5 explored — in production each click = 1 article pageview + GAM ads');
+          } else {
+            showToast('Opened in a new tab (mockup) — ' + (5 - n) + ' matches left to explore');
+          }
+        } else {
+          showToast('Already explored — try another match');
+        }
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-q').forEach(function (q) {
+      q.addEventListener('click', function () {
+        var item = q.closest('.faq-item');
+        var ans = item.querySelector('.faq-a');
+        var open = item.classList.toggle('open');
+        ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0';
+      });
+    });
+
+    // More options
+    document.getElementById('moreBtn').addEventListener('click', function () {
+      showToast('In production: loads 3 more subprime cards (more pageviews = more monetization)');
+    });
+  </script>
+</body>
+
+</html>
