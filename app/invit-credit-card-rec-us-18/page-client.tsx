@@ -118,21 +118,15 @@ function openTargetInCurrentTab() {
 
 function AdPlaceholder({ slotId }: { slotId: "av_top" | "av_content_2" }) {
   return (
-    <div className="shadow-sm">
-      <p className="text-center text-[9px] font-medium uppercase tracking-[0.14em] text-[#9aa1ab]">
-        Advertisement
-      </p>
-      <div
-        id={slotId}
-        suppressHydrationWarning
-        data-actview=""
-        data-actview-slot="square"
-        data-actview-size="square"
-        className="flex min-h-[250px] items-center justify-center rounded-[10px] border border-dashed border-[#c4c9d0] bg-[repeating-linear-gradient(45deg,#fafbfc,#fafbfc_10px,#f1f3f5_10px,#f1f3f5_20px)] px-3 text-center text-[11px] font-semibold text-[#9aa1ab]"
-      >
-        GAM Ad Slot {slotId === "av_top" ? "#1" : "#2"} - 300x250
-      </div>
-    </div>
+    <div
+      id={slotId}
+      suppressHydrationWarning
+      data-actview=""
+      data-actview-slot="square"
+      data-actview-size="square"
+      aria-label={`Advertisement ${slotId}`}
+      className="mx-auto flex min-h-[250px] w-full max-w-[300px] items-center justify-center overflow-hidden"
+    />
   );
 }
 
