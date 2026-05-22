@@ -1,13 +1,13 @@
 {
   "name": "topfinanzas-us-next",
   "version": "0.1.0",
-  "packageManager": "pnpm@11.1.3",
+  "packageManager": "pnpm@11.2.2",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack -p 3040",
     "build": "NODE_OPTIONS='--max-old-space-size=4096' next build && bash ./scripts/sync-standalone-assets.sh",
     "start": "next start -p 3040",
-    "lint": "next lint",
+    "lint": "eslint .",
     "format": "prettier --write .",
     "verify:requirements": "node scripts/verify-requirements-pages.js",
     "test:brevo": "node scripts/test-brevo-new-contact.js",
@@ -100,6 +100,7 @@
     "@types/node": "^25.9.0",
     "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
+    "eslint": "^9.31.0",
     "eslint-config-next": "16.2.6",
     "postcss": "^8",
     "prettier": "^3.8.1",
