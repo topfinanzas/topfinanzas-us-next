@@ -17,7 +17,7 @@ const REDIRECT_URL = "http://redirect.topfinanzas.com/experiment_chat_top_1";
 export default function CreditCardRecommenderP2Page() {
   return (
     <FinanceChatOfferwall
-      botName="Card Matcher"
+      botName="Linda"
       greeting="Let's match you with the right card."
       questions={CREDIT_CARD_QUIZ_P2_QUESTIONS}
       theme="blue"
