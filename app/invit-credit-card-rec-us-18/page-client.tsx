@@ -15,7 +15,8 @@ import {
 } from "@/components/ui/accordion";
 import { cn } from "@/lib/utils";
 
-const TARGET_URL = "https://redirect.topfinanzas.com/experimento_test_3";
+const TARGET_URL =
+  "https://redirect.topfinanzas.com/red_boton_landing_a_producto";
 
 type MatchBadgeTone = "green" | "blue" | "amber";
 
