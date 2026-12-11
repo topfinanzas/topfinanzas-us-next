@@ -17,7 +17,8 @@ echo "[2/6] Pulling latest changes from Git repository (origin $MAIN_BRANCH)..."
 sudo git pull origin "$MAIN_BRANCH"
 
 echo "[3/6] Installing dependencies with pnpm..."
-sudo env "PATH=$PATH" pnpm install
+# --frozen-lockfile: never rewrite the lockfile on the server (keeps it equal to git).
+sudo env "PATH=$PATH" pnpm install --frozen-lockfile --config.confirmModulesPurge=false
 
 echo "[4/6] Removing previous build directory (.next)..."
 # Use -f to force removal without prompts and ignore if it doesn't exist
